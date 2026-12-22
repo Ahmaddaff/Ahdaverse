@@ -50,6 +50,26 @@ export const viewport: Viewport = {
   themeColor: "#0D0B14",
 };
 
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  mainEntity: {
+    "@type": "Person",
+    name: "Ahmad Dafanda Abdullah",
+    alternateName: "Ahmaddaff",
+    jobTitle: "Web Developer & IoT Engineer",
+    description:
+      "Web Developer & IoT Engineer (Smart Spirometry), Universitas Amikom Purwokerto. Legislative Leader, Senat Mahasiswa 2026.",
+    url: "https://ahdaverse.vercel.app",
+    sameAs: [
+      "https://github.com/Ahmaddaff",
+      "https://github.com/Ahmaddaff/smart-spirometry-web",
+      "https://github.com/Ahmaddaff/spiro-rakyat-web",
+      "https://www.linkedin.com/in/ahmad-da-b1a960357",
+    ],
+  },
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -60,7 +80,13 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${jakarta.variable} ${jetbrainsMono.variable}`}
     >
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
