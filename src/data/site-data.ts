@@ -1,4 +1,5 @@
 import {
+  Activity,
   Github,
   Globe,
   Instagram,
@@ -58,7 +59,16 @@ export const socials: Social[] = [
     icon: MessageCircle,
   },
   { name: "GitHub", href: "https://github.com/Ahmaddaff", icon: Github },
-  { name: "Website", href: "https://aboutdafanda.vercel.app", icon: Globe },
+  {
+    name: "Website",
+    href: "https://ahdaverse.vercel.app",
+    icon: Globe,
+  },
+  {
+    name: "Spiro Rakyat",
+    href: "https://spirorakyat.vercel.app",
+    icon: Activity,
+  },
 ];
 
 export const navLinks = [
@@ -254,15 +264,27 @@ export const projects: Project[] = [
     title: "Smart Spirometry",
     category: "IoT & Health Tech",
     description:
-      "Proyek IoT pengukur kapasitas paru-paru berbasis mikrokontroler dan sensor aliran air (waterflow sensor) yang mengukur volume serta laju tiupan napas secara real-time. Tersedia dua web: halaman pengujian tiupan napas dan halaman penjelasan perangkat.",
+      "Platform IoT pengukur kapasitas paru-paru berbasis mikrokontroler dan waterflow sensor yang menghitung volume serta laju tiupan napas secara real-time. Dashboard utama tanpa alat tersedia lewat halaman uji tiup, sedangkan penjelasan tim & perangkatnya ada di company profile BreatheSync.",
     tags: ["IoT", "Mikrokontroler", "Waterflow Sensor", "Telemetri"],
     icon: "activity",
-    demo: "https://ungu.in/smartspirometry",
-    demoLabel: "Live Test",
-    demo2: "https://ungu.in/profilesmartspirometry",
-    demo2Label: "Device Profile",
+    demo: "https://smartspirometry.vercel.app",
+    demoLabel: "Dashboard",
+    demo2: "https://profilesmartspirometry.vercel.app",
+    demo2Label: "Company Profile",
     repo: "https://github.com/Ahmaddaff/smart-spirometry-web",
     featured: true,
+  },
+  {
+    title: "Spiro Rakyat",
+    category: "IoT & Health Tech",
+    description:
+      "Versi publik dari Smart Spirometry dengan tampilan light-mode yang lebih sederhana. Alat yang sama, database yang sama, dan reading yang sama — bedanya hanya satu mesin AI untuk diagnosa pernapasan, sehingga hasilnya lebih ringan dan mudah dipahami pengguna awam.",
+    tags: ["IoT", "Spirometri", "AI Diagnosa", "Realtime"],
+    icon: "activity",
+    demo: "https://spirorakyat.vercel.app",
+    demoLabel: "Live Dashboard",
+    repo: "https://github.com/Ahmaddaff/spiro-rakyat-web",
+    featured: false,
   },
   {
     title: "AmikomMart — SisTer",
