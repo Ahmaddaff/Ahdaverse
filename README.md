@@ -2,21 +2,6 @@
 
 Website personal branding single-page (SPA-style) yang modern, interaktif, dan high-converting — dibangun langsung dari data CV.
 
-## Ringkasan Proyek (5W1H)
-
-| Aspek | Keterangan |
-|---|---|
-| **What (Apa)** | Website portfolio pribadi utama (AHDAVERSE) yang modern dan interaktif, dibangun langsung dari data CV Ahmad Dafanda Abdullah dengan gaya dark obsidian + aksen neon cyan/violet. |
-| **Why (Kenapa)** | Menggantikan profil statis Batch 1 dengan pengalaman yang lebih menarik dan high-converting: menunjukkan keahlian web & IoT sekaligus membedakan identitas personal lewat brand AHDAVERSE, lengkap dengan elemen gamifikasi. |
-| **Who (Siapa)** | Dibuat oleh Ahmad Dafanda Abdullah untuk rekruter, dosen, calon mitra, dan pengunjung umum yang ingin mengenal karyanya. |
-| **When (Kapan)** | Dibuat 17 Oktober 2026 (Batch 2), aktif dipelihara hingga Desember 2026 sebagai website profil utama. |
-| **Where (Di mana)** | Universitas Amikom Purwokerto; di-deploy di Vercel sebagai situs profil utama. |
-| **How (Bagaimana / Mekanisme)** | Next.js 15 (App Router) + TypeScript + Tailwind CSS. Animasi scroll dengan Framer Motion, efek Aceternity-style (grid, spotlight, tracing beam, tech marquee), serta objek 3D icosahedron + particle starfield via React Three Fiber / Three.js. Section About/Skills/Experience/Projects dikunci oleh minigame yang membuka akses setelah pemain menang, dengan status tersimpan di localStorage. JSON-LD `ProfilePage`/`Person` + `sameAs` dipasang untuk SEO; `public/` berisi `robots.txt` dan `sitemap.xml`. |
-
-**Link live:** https://ahdaverse.vercel.app
-
----
-
 ## Tech Stack
 
 - **Next.js 15** (App Router) + **TypeScript**
